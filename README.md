@@ -1,9 +1,10 @@
-#Windows Server 2025 – Active Directory Lab#
-#Project Overview#
+# Windows Server 2025 – Active Directory Lab
+---
+## Project Overview#
 
 Building and configuring a Windows Server 2025 Active Directory environment to simulate a corporate IT infrastructure.
 
-##Server Information##
+## Server Information
 
 Operating System: Windows Server 2025 Standard Evaluation
 Server Name: TECHCORP-DC01
@@ -16,7 +17,7 @@ DNS Server: Installed
 Global Catalog: Enabled
 Forest Functional Level: Windows Server 2025
 
-##Project Objectives##
+## Project Objectives
 
 Configure Windows Server 2025
 Rename the server
@@ -33,7 +34,7 @@ Join Windows 11 client to the domain
 Test domain authentication
 Verify configurations using PowerShell
 
-##Phase 1 – Server Configuration##
+## Phase 1 – Server Configuration
 
 Install Windows Server 2025
 Configure server hostname
@@ -44,7 +45,7 @@ Install DNS role
 Promote server to Domain Controller
 Create techcorp.local domain
 
-##Phase 2 – Active Directory Management##
+## Phase 2 – Active Directory Management
 
 Create Organizational Units
 Create domain user accounts
@@ -52,13 +53,13 @@ Create security groups
 Assign users to security groups
 Verify Active Directory objects using PowerShell
 
-##Phase 3 – Group Policy Management##
+## Phase 3 – Group Policy Management
 Configure password policies
 Configure account lockout policies
 Create department-specific Group Policy Objects
 Test policy application
 
-##Phase 4 – Domain Client Integration##
+## Phase 4 – Domain Client Integration
 
 Set up Windows 11 client
 Configure client DNS
@@ -66,7 +67,7 @@ Join client to techcorp.local
 Verify domain login
 Test domain user authentication
 
-##Phase 5 – Testing and Verification##
+## Phase 5 – Testing and Verification
 
 Verify Active Directory domain
 Verify Domain Controller identity
@@ -77,7 +78,7 @@ Verify DNS name resolution
 Test domain authentication
 Verify Group Policy application
 
-##Technologies Used##
+## Technologies Used
 
 Windows Server 2025
 Active Directory Domain Services (AD DS)
@@ -87,7 +88,7 @@ Group Policy Management
 Windows 11
 GitHub
 
-##Skills Demonstrated##
+## Skills Demonstrated
 
 Windows Server Administration
 Active Directory Administration
@@ -100,10 +101,12 @@ Group Policy Administration
 IT Infrastructure Troubleshooting
 Technical Documentation
 
-##Project Screenshots##
+## Project Screenshots
 
 Screenshots and documentation will be added throughout each project phase.
 
-##Project Status##
+## Project Status
 
 Currently building and configuring the TechCorp Active Directory environment.
+
+---
