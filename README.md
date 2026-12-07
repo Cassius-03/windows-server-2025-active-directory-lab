@@ -59,6 +59,8 @@ Configure domain-wide password security requirements.
 - Configure maximum password age (90 days)
 - Configure minimum password age (1 day)
 
+
+
 ## Account Lockout Policy
 Configure account protection against repeated failed login attempts.
 
@@ -75,9 +77,11 @@ Configure account protection against repeated failed login attempts.
 - [] Verify policy application on domain client
 
 ## HR Department Group Policy
-- [] Create HR department GPO
-- [] Configure HR workstation restrictions
-- [] Verify policy application
+- [x] Create HR department GPO
+- [x] Configure HR workstation restrictions
+- [x] Configure Command Prompt restrictions 
+- [x] Disable Command Prompt script processing 
+- [] Verify policy application on domain client
 
 ## Finance Department Group Policy
 - [] Create Finance department GPO
@@ -87,9 +91,9 @@ Configure account protection against repeated failed login attempts.
 ## Group Policy Verification
 - [x] Configure domain password policy using Powershell 
 - [x] Verify domain password policy using Powershell
-- [] Apply policies using gpupdate /force
+- [] Apply policies using **gpupdate /force**
 - [] Verify effective domain password policy using PowerShell
-- [] Verify applied policies using gpresult
+- [] Verify applied policies using **gpresult**
 - [] Capture Group Policy configuration screenshots
 
 ## Phase 4 – Domain Client Integration
