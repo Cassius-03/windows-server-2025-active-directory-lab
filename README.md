@@ -47,11 +47,11 @@ Create techcorp.local domain
 
 ## Phase 2 – Active Directory Management
 
-Create Organizational Units
-Create domain user accounts
-Create security groups
-Assign users to security groups
-Verify Active Directory objects using PowerShell
+- [x] Create **5** Organizational Units
+- [x] Create **3** domain user accounts
+- [x] Create **3** security groups
+- [x] Assign **3** users to security groups
+- [x] Verify Active Directory objects using PowerShell
 
 ## Phase 3 – Group Policy Management
 Configure password policies
