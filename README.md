@@ -84,9 +84,9 @@ Configure account protection against repeated failed login attempts.
 - [] Verify policy application on domain client
 
 ## Finance Department Group Policy
-- [] Create Finance department GPO
-- [] Configure Finance workstation restrictions
-- [] Verify policy application
+- [x] Create Finance department GPO
+- [x] Configure Finance workstation restrictions
+- [x] Verify policy application
 
 ## Group Policy Verification
 - [x] Configure domain password policy using Powershell 
@@ -177,4 +177,6 @@ Currently building and configuring the TechCorp Active Directory environment.
 
 **Completed:** Phase 1 – Server Configuration and Phase 2 – Active Directory Management.
 
-**In Progress:** Phase 3 – Group Policy Management.
+**In Progress:** 
+- Phase 3 – Group Policy Management.
+- Finance Workstation Policy implementation and verification
