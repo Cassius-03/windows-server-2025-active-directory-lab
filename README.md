@@ -54,6 +54,7 @@ Create techcorp.local domain
 - [x] Verify Active Directory objects using PowerShell
 
 ## Phase 3 – Group Policy Management
+
 Configure password policies
 Configure account lockout policies
 Create department-specific Group Policy Objects
