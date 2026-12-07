@@ -66,18 +66,31 @@ Configure account protection against repeated failed login attempts.
 - Configure account lockout duration (15 minutes)
 - Configure lockout observation window (15 minutes)
 
-## Department-Specific Group Policy Objects
-- Create IT department GPO
-- Create HR department GPO
-- Create Finance department GPO
-- Link GPOs to appropriate Organizational Units
-- Test policy application
+## IT Department Group Policy
+**GPO:** TechCorp - IT Workstation Policy
+
+- [x] Create IT department GPO
+- [] Configure Control Panel restrictions
+- [] Configure local Administrator account naming policy
+- [] Verify policy application on domain client
+
+## HR Department Group Policy
+- [] Create HR department GPO
+- [] Configure HR workstation restrictions
+- [] Verify policy application
+
+## Finance Department Group Policy
+- [] Create Finance department GPO
+- [] Configure Finance workstation restrictions
+- [] Verify policy application
 
 ## Group Policy Verification
-- Apply policies using gpupdate /force
-- Verify effective domain password policy using PowerShell
-- Verify applied policies using gpresult
-- Capture Group Policy configuration screenshots
+- [x] Configure domain password policy using Powershell 
+- [x] Verify domain password policy using Powershell
+- [] Apply policies using gpupdate /force
+- [] Verify effective domain password policy using PowerShell
+- [] Verify applied policies using gpresult
+- [] Capture Group Policy configuration screenshots
 
 ## Phase 4 – Domain Client Integration
 - Set up Windows 11 client
